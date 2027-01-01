@@ -6,6 +6,7 @@ BiliWorkshop 插件商店的索引仓库（独立仓库，不放在主程序仓�
 
 - `registry.json` — 社区区（`biliworkshop社区`），只放 BiliWorkshop 自己维护的插件；条目由主仓库的发布流程在发布社区插件时自动写入（首次发布前为空数组）。
 - `community.json` — 未审核区索引，GitHub Actions 自动生成，**不要手改**。
+- `latest.json` — 主程序更新清单（版本、发布日期、Release 正文、下载地址、sha256、大小），由主仓库发版 workflow 在推送 tag `vX.Y.Z` 时自动写入，**不要手改**。
 - `scripts/validate-registry.mjs` — 校验 `registry.json`。
 - `scripts/build-community.mjs` — 抓 `topic:biliworkshop-plugin` → 核对 4 条门槛 → 生成 `community.json`。
 - `.github/workflows/update-community.yml` — 每小时跑一次 + 手动触发，生成后发布到 GitHub Pages。
@@ -16,10 +17,11 @@ BiliWorkshop 插件商店的索引仓库（独立仓库，不放在主程序仓�
 2. 仓库必须是公开的，Pages 与 jsDelivr 才能读取。
 3. 仓库 Settings → Pages → Source 选 **GitHub Actions**。
 4. Actions 里手动跑一次 `update-community`，确认 `community.json` 生成成功。
-5. 社区插件由主仓库的发布流程写入 `registry.json`；写入后 push 到 `main` 会触发 `update-community` 重新发布 Pages。
-6. 索引地址（Pages）：
+5. 社区插件由主仓库的发布流程写入 `registry.json`；主程序发版时写入 `latest.json`；写入后 push 到 `main` 会触发 `update-community` 重新发布 Pages。
+6. 索引与更新清单地址（Pages）：
    - `https://<owner>.github.io/<repo>/registry.json`
    - `https://<owner>.github.io/<repo>/community.json`
+   - `https://<owner>.github.io/<repo>/latest.json`
 
 ## 未审核区收录门槛（4 条全满足才收录）
 
