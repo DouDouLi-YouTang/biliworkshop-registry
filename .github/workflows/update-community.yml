@@ -6,6 +6,7 @@ on:
     paths:
       - registry.json
       - community.json
+      - latest.json
       - scripts/**
       - .github/workflows/update-community.yml
   schedule:
@@ -43,6 +44,7 @@ jobs:
         run: |
           mkdir -p site
           cp community.json registry.json site/
+          if [ -f latest.json ]; then cp latest.json site/; fi
 
       - uses: actions/configure-pages@v5
 
