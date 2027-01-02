@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
-  "version": "0.2.0",
-  "tag": "v0.2.0",
-  "publishedAt": "2027-01-01T12:20:11.000Z",
-  "notes": "**Full Changelog**: https://github.com/DouDouLi-YouTang/BiliWorkshop/compare/v0.1.0...v0.2.0",
-  "downloadUrl": "https://github.com/DouDouLi-YouTang/BiliWorkshop/releases/download/v0.2.0/BiliWorkshop_0.2.0_x64-setup.exe",
-  "sha256": "68ec73b28918597489e8af07e622441d1c26ced1fe67b1dbdfb980445c38ffbc",
-  "size": 4275107
+  "version": "0.3.0",
+  "tag": "v0.3.0",
+  "publishedAt": "2027-01-02T16:46:52.000Z",
+  "notes": "**Full Changelog**: https://github.com/DouDouLi-YouTang/BiliWorkshop/compare/v0.2.0...v0.3.0",
+  "downloadUrl": "https://github.com/DouDouLi-YouTang/BiliWorkshop/releases/download/v0.3.0/BiliWorkshop_0.3.0_x64-setup.exe",
+  "sha256": "f4fe64675fe9d619f69d32cb0002ce02a3a9a2f724c365df37ebcec394a048bc",
+  "size": 4317517,
+  "runtime": {
+    "url": "https://github.com/DouDouLi-YouTang/BiliWorkshop/releases/download/v0.3.0/biliworkshop-runtime-0.3.0.zip",
+    "sha256": "0fd926718e4d7fbf31906820521551e068df3986d55be811d4351fd6d18dede6",
+    "size": 1378546,
+    "minBootstrapVersion": "0.2.0"
+  }
 }
